@@ -1,4 +1,4 @@
-# ai-strategy-lab-media
+# indivance-media
 
 Xの投稿に付ける図（GIF）の置き場です。だれでも見られます。
 
